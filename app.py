@@ -33,15 +33,16 @@ TEXTS = {
         "subtitle": "Nine-Category Star-Rating Classification (0.5–4.5)",
         "description": (
             "This prototype uses a locked XGBoost model and three routinely "
-            "available on-pack nutrients to generate an approximate nine-category "
-            "HSR-derived classification for prepackaged ready foods. The nine "
-            "categories correspond to the observed HSR values from 0.5 to 4.5 "
-            "stars; no products with an HSR of 5.0 were observed in the study sample."
+            "available on-pack nutrients to approximate constructed Health Star "
+            "Rating (HSR)-derived classifications for Chinese ready foods. The "
+            "nine categories correspond to constructed HSR ratings ranging from "
+            "0.5 to 4.5 stars in 0.5-star increments. No products in the study "
+            "sample had a constructed HSR rating of 5.0 stars."
         ),
         "target_audience": "🎯 Intended Users",
         "audience_desc": (
-            "Designed for researchers and public-health practitioners exploring "
-            "food-supply monitoring in settings where complete HSR inputs are unavailable."
+            "Intended for researchers and public health practitioners investigating "
+            "reduced-input approaches to food classification in data-constrained settings."
         ),
         "problem_statement": "📊 Problem Statement",
         "problem_desc": (
@@ -50,18 +51,20 @@ TEXTS = {
         ),
         "solution": "💡 Prototype Approach",
         "solution_desc": (
-            "The locked model uses sodium, energy and protein to approximate one "
-            "of the nine observed HSR-derived categories and provides SHAP-based "
-            "explanations of individual predictions."
+            "The locked model uses sodium, energy and protein to predict one of nine "
+            "constructed HSR-derived categories and provides SHAP-based explanations "
+            "of individual model predictions."
         ),
         "mission": "🚀 Intended Application",
         "mission_desc": (
-            "This prototype demonstrates a reduced-input approach for exploratory "
-            "food-supply monitoring and comparisons among products within the same "
-            "ready-food category when complete inputs for direct HSR calculation "
-            "are unavailable. The output is a predicted HSR-derived category and "
-            "should not be interpreted as a formally calculated Health Star Rating "
-            "or an independent assessment of overall product healthfulness."
+            "This prototype serves as a proof of concept for approximating constructed "
+            "HSR-derived classifications from reduced label inputs. The predicted "
+            "categories should not be interpreted as formally calculated Health Star "
+            "Ratings or independent assessments of product healthfulness. External "
+            "validation against HSR ratings calculated from fully observed inputs "
+            "in independent samples and broader food categories is required before "
+            "exploratory food-supply monitoring, within-category comparisons or "
+            "consumer-facing and regulatory applications can be considered."
         ),
         "input_variables": "🔢 Available On-Pack Input Variables",
         "sodium_label": "Sodium (mg/100 g)",
@@ -178,9 +181,9 @@ TEXTS = {
         "title": "🍱 HSR衍生正面标签原型",
         "subtitle": "九分类星级标签（0.5–4.5）",
         "description": (
-            "本原型使用已锁定的XGBoost模型，根据包装上常规标示的三项营养素，"
-            "为预包装即食食品生成近似的九分类HSR衍生结果。九个类别对应研究样本"
-            "中观察到的0.5至4.5星HSR值；样本中未观察到HSR为5.0星的产品。"
+            "本原型使用已锁定的XGBoost模型，根据食品包装上常规标示的三项营养素，"
+            "近似预测中国预制食品的构造健康星级评分（HSR）衍生类别。九个类别对应"
+            "0.5至4.5星的构造HSR评分，以0.5星为间隔。研究样本中不存在构造HSR评分为5.0星的产品。"
         ),
         "target_audience": "🎯 预期使用者",
         "audience_desc": (
@@ -194,15 +197,15 @@ TEXTS = {
         ),
         "solution": "💡 原型方法",
         "solution_desc": (
-            "已锁定的模型使用钠、能量和蛋白质，近似预测九个已观察到的"
-            "HSR衍生类别之一，并使用SHAP解释各输入变量对单次预测的贡献。"
+            "已锁定的模型使用钠、能量和蛋白质，近似预测九个构造HSR衍生类别之一，"
+            "并通过SHAP解释各输入变量对单次模型预测的贡献。"
         ),
         "mission": "🚀 预期应用",
         "mission_desc": (
-            "当无法获得直接计算HSR所需的完整信息时，本原型展示了一种基于较少"
-            "输入的探索性食品供应监测方法，并可辅助比较同一即食食品类别内产品"
-            "的相对差异。模型输出是预测的HSR衍生类别，不代表正式计算得到的健康"
-            "星级评分，也不构成对产品整体健康程度的独立评价。"
+            "本原型旨在验证利用有限的食品标签信息近似预测构造HSR衍生类别的可行性。"
+            "预测类别不应被解释为正式计算得到的健康星级评分，也不构成对产品健康程度的独立评价。"
+            "在考虑开展探索性食品供应监测、同类产品比较、面向消费者的应用或监管应用之前，"
+            "仍需在独立样本和更广泛的食品类别中，基于完整观测信息计算的HSR评分进行外部验证。"
         ),
         "input_variables": "🔢 包装上可获得的输入变量",
         "sodium_label": "钠（mg/100 g）",
