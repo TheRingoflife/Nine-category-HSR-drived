@@ -484,17 +484,10 @@ if st.sidebar.button(texts["predict_button"], type="primary", use_container_widt
             try:
                 explainer = shap.Explainer(model.predict_proba, background_data)
                 shap_values = explainer(user_scaled_df)
-                expected_value = model.predict_proba(background_data).mean(axis=0)
-                if hasattr(shap_values, "values"):
-                    if len(shap_values.values.shape) == 3:
-                        shap_vals = shap_values.values[0, :, prediction]
-                        base_val = expected_value[prediction]
-                    else:
-                        shap_vals = shap_values.values[0, :]
-                        base_val = expected_value[0]
-                else:
-                    shap_vals = shap_values[0, :]
-                    base_val = expected_value[0]
+
+                class_index = int(np.flatnonzero(model.classes_ == prediction)[0])
+                shap_vals = shap_values.values[0, :, class_index]
+                base_val = float(shap_values.base_values[0, class_index])
 
                 col_a, col_b = st.columns(2)
                 with col_a:
